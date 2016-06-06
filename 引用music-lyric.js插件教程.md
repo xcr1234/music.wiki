@@ -3,7 +3,7 @@
 
 `git clone https://git.coding.net/xcr_abcd/music.git`
 
-项目中最核心的就是[js/lrc.js](../js/lrc.js)了，它不依赖于jQuery，但您可以选择与jQuery一同使用。
+项目中最核心的就是js/lrc.js了，它不依赖于jQuery，但您可以选择与jQuery一同使用。
 
 共有4个demo，分别是libai.html、81.html、video.html、music.html，您可以打开index.html查看总汇。
 

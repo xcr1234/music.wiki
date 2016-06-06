@@ -1,8 +1,10 @@
 
 首先获取项目
+
 `git clone https://git.coding.net/xcr_abcd/music.git`
 
-项目中最核心的就是[js/lrc.js](js/lrc.js)了，它不依赖于jQuery，但您可以选择与jQuery一同使用。
+项目中最核心的就是[../js/lrc.js](js/lrc.js)了，它不依赖于jQuery，但您可以选择与jQuery一同使用。
+
 共有4个demo，分别是libai.html、81.html、video.html、music.html，您可以打开index.html查看总汇。
 
 由于动态读取歌词.lrc文件需要用ajax技术，所以不要双击直接打开，您应该使用HTTP服务器（例如tomcat,jelly)，部署到服务器上运行。
